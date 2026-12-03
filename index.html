@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cách AFF Pay xử lý dữ liệu trong Reels Tool và cách yêu cầu xóa dữ liệu.">
+  <title>Chính sách quyền riêng tư | Reels Tool · AFF Pay</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172536; background: #f1f5f6; line-height: 1.65; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 49rem; margin: clamp(0.75rem, 5vw, 3rem) auto; padding: clamp(1.125rem, 5vw, 3rem); background: #fff; border: 1px solid #dbe5e8; border-radius: 1rem; overflow-wrap: anywhere; }
+    header { border-bottom: 1px solid #dbe5e8; padding-bottom: 1.25rem; }
+    h1, h2 { line-height: 1.22; letter-spacing: -.02em; }
+    h1 { margin: .35rem 0 .65rem; font-size: clamp(1.85rem, 5vw, 2.75rem); }
+    h2 { margin: 2rem 0 .55rem; font-size: 1.35rem; }
+    p { margin: .65rem 0; }
+    ul, ol { padding-left: 1.45rem; }
+    li + li { margin-top: .45rem; }
+    .meta { color: #40586a; }
+    .brand { color: #086459; font-weight: 700; }
+    a { color: #075e55; text-decoration-thickness: .09em; text-underline-offset: .18em; }
+    a:focus-visible { outline: 2px solid #075e55; outline-offset: 3px; }
+    nav { margin-top: .9rem; }
+    .callout { margin-top: 1.75rem; padding: 1rem 1.15rem; background: #edf7f5; border-left: .25rem solid #087567; border-radius: .45rem; }
+    .callout h2 { margin-top: 0; }
+    @media (max-width: 52rem) { main { margin-inline: .75rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">AFF Pay · Reels Tool</p>
+      <h1>Chính sách quyền riêng tư</h1>
+      <p class="meta">Ứng dụng Facebook · App ID 2154745685141760<br>Hiệu lực từ <time datetime="2026-12-03">03/12/2026</time></p>
+      <nav aria-label="Điều hướng"><a href="#xoa-du-lieu">Xóa dữ liệu</a> · <a href="#english" lang="en">English summary</a></nav>
+    </header>
+    <section>
+      <h2>Reels Tool hoạt động như thế nào?</h2>
+      <p>AFF Pay vận hành Reels Tool để đăng video Reels quảng bá sản phẩm lên Trang Facebook AFF Pay do AFF Pay quản lý. Khi khách hàng AFF Pay gửi yêu cầu gắn liên kết sản phẩm, ứng dụng đăng bình luận dưới danh nghĩa Trang trên một Reel của Trang. Ứng dụng đọc trạng thái đăng video và trạng thái hiển thị của bình luận, kể cả khi bình luận bị ẩn, và gửi yêu cầu xóa bình luận của Trang khi hết hạn.</p>
+    </section>
+    <section>
+      <h2>Dữ liệu xử lý và mục đích</h2>
+      <ul>
+        <li>Nội dung Trang cần để đăng và kiểm tra bài đăng, như video, chú thích, nội dung bình luận, mã định danh và đường dẫn Reel hoặc bình luận, cùng trạng thái đăng và hiển thị.</li>
+        <li>Liên kết sản phẩm do khách cung cấp, gồm mã tiếp thị liên kết và mã <code>sub_id</code> gắn với khách. Ứng dụng dùng các mã này để gắn đúng liên kết, nhận diện yêu cầu trùng và áp dụng giới hạn sử dụng.</li>
+        <li>Mốc thời gian gửi yêu cầu, đăng, kiểm tra, hết hạn hoặc xóa và bản ghi trạng thái để vận hành dịch vụ và xử lý lỗi.</li>
+      </ul>
+      <p>Người xem không cần đăng nhập Reels Tool. Ứng dụng không thu thập hồ sơ cá nhân, email hoặc tin nhắn riêng của người xem. Khi kiểm tra bình luận đã đăng, ứng dụng có thể đọc tạm thời nội dung công khai, mã bình luận và thông tin tác giả mà Facebook trả về để nhận ra bình luận của chính Trang.</p>
+    </section>
+    <section>
+      <h2>Hiển thị, chia sẻ và bảo mật</h2>
+      <p>AFF Pay không bán dữ liệu cá nhân hoặc chia sẻ dữ liệu cho bên thứ ba để họ quảng cáo. Ứng dụng gửi nội dung và mã định danh cần thiết cho Meta qua API để đăng, kiểm tra và xóa nội dung. Khi bình luận hiển thị công khai trên Facebook, người xem có thể thấy liên kết tiếp thị và các mã nằm trong liên kết. Khi người xem mở liên kết, nền tảng đích xử lý lượt truy cập theo chính sách của họ.</p>
+      <p>Mã truy cập của Trang được lưu phía máy chủ và dùng để xác thực các thao tác với Meta. Hai trang chính sách tĩnh không nhúng công cụ theo dõi hoặc đặt cookie.</p>
+    </section>
+    <section>
+      <h2>Thời gian lưu giữ</h2>
+      <p>Ứng dụng lên lịch xóa bình luận sau thời gian cấu hình, mặc định khoảng 10 phút. Bình luận có thể tồn tại lâu hơn nếu Facebook chưa xác nhận xóa hoặc dịch vụ phải thử lại.</p>
+      <p>Hồ sơ yêu cầu, mã định danh, trạng thái và nhật ký kỹ thuật có thể được giữ lâu hơn để vận hành, xử lý lỗi và khôi phục dịch vụ. Nhật ký ghi các sự kiện kỹ thuật cần cho vận hành. Hồ sơ và bản sao lưu không tự xóa theo thời hạn của bình luận.</p>
+    </section>
+    <section class="callout" id="xoa-du-lieu">
+      <h2>Quyền của bạn và cách yêu cầu xóa dữ liệu</h2>
+      <p>Bạn có thể yêu cầu truy cập, sửa, xóa hoặc hạn chế xử lý dữ liệu liên quan đến mình, hoặc phản đối việc xử lý theo quy định áp dụng.</p>
+      <p>Gửi yêu cầu đến <a href="mailto:duc94na@gmail.com">duc94na@gmail.com</a>. AFF Pay đặt mục tiêu phản hồi ban đầu trong 2 ngày kể từ khi nhận email và tuân thủ thời hạn pháp luật áp dụng. Xem <a href="data-deletion.html">hướng dẫn xóa dữ liệu</a> để biết thông tin cần gửi.</p>
+    </section>
+    <section id="english" lang="en">
+      <h2>English summary</h2>
+      <p>AFF Pay’s Reels Tool publishes promotional Reels on its own Facebook Page, posts customer-requested affiliate links as Page comments, checks post and comment status, and requests deletion of expired comments. It processes Page content, video and comment identifiers, product URLs with affiliate and customer reference codes, timestamps, and operational records. It does not build viewer profiles or sell personal data. Public comments can expose the affiliate URL and its codes. Page access tokens are stored server-side.</p>
+      <p>The default comment deletion schedule is about 10 minutes. Retries may take longer, and operational records can outlast a comment. Email <a href="mailto:duc94na@gmail.com">duc94na@gmail.com</a> for data requests or see the <a href="data-deletion.html#english">data deletion instructions</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
